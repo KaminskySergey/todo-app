@@ -89,7 +89,7 @@ export default function SignInForm() {
                             id="email"
                             type="email"
                             placeholder="mail@loopple.com"
-                            className="w-full h-12 px-5 text-sm font-medium outline-none bg-transparent placeholder-gray-500 border border-grey-200 rounded-2xl focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition"
+                            className="w-full h-12 px-5 text-sm font-medium outline-none bg-transparent placeholder-gray-500 border border-gray-500 rounded-3xl focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition"
                             onChange={(value) => handleChange('email', value)}
                             name="email"
                             value={form.email}
@@ -103,7 +103,7 @@ export default function SignInForm() {
                                 id="password"
                                 type={type}
                                 placeholder='*************'
-                                className="w-full h-12 px-5 text-sm font-medium outline-none bg-transparent placeholder-gray-500 border border-grey-200 rounded-2xl focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition"
+                                className="w-full h-12 px-5 text-sm font-medium outline-none bg-transparent placeholder-gray-500 border border-gray-500 rounded-3xl focus:border-blue-500 focus:ring-1 focus:ring-blue-500 transition"
                                 onChange={(value) => handleChange('password', value)}
                                 name="password"
                                 value={form.password}
@@ -131,7 +131,7 @@ export default function SignInForm() {
                     <button
                         type='submit'
                         disabled={loading}
-                        className="w-full cursor-pointer px-6 py-5 text-sm font-bold leading-none text-white transition duration-300 md:w-96 rounded-2xl hover:bg-blue-600 focus:ring-4 focus:ring-blue-100 bg-blue-500"
+                        className="w-full cursor-pointer px-6 py-5 text-sm font-bold leading-none text-white transition duration-300 md:w-96 rounded-3xl hover:bg-blue-600 focus:ring-4 focus:ring-blue-100 bg-blue-500"
                     >
                         {loading ? 'Signing in...' : 'Sign In'}
                     </button>
@@ -143,7 +143,7 @@ export default function SignInForm() {
                     <button
                         type="button"
                         onClick={() => signIn("google", { callbackUrl: "/dashboard" })}
-                        className="w-full flex items-center justify-center gap-3 cursor-pointer px-6 h-[54px] text-sm font-bold leading-none border border-gray-500 text-black transition duration-300 md:w-96 rounded-2xl bg-transparent hover:bg-gray-200 focus:ring-4 focus:ring-blue-100"
+                        className="w-full flex items-center justify-center gap-3 cursor-pointer px-6 h-[54px] text-sm font-bold leading-none border border-gray-500 text-black transition duration-300 md:w-96 rounded-3xl bg-transparent hover:bg-gray-200 focus:ring-4 focus:ring-blue-100"
                     >
                         <GoogleIcon /> Sign in with Google
                     </button>
